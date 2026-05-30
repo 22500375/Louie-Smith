@@ -1,0 +1,100 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+body{
+    background-color: #fff;
+}
+
+.foto{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+header{
+    width: 22%;
+    text-align: center;
+    padding: 45px;
+}
+
+h1{
+    line-height: 1.5;
+    margin-top: 10px;
+    font-size: 22px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+ul{
+    margin: 15px;
+}
+
+header li{
+    line-height: 1.8;
+    font-family: "Montserrat", Arial, sans-serif;
+    margin-bottom: 8px;
+    font-weight: bolder;
+    list-style: none;
+    font-size: 18px;
+}
+
+a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.658);
+    
+}
+
+a:hover{
+    color: rgb(0, 0, 0);
+    transition: 0.1s;
+    text-decoration: underline;
+}
+
+h2{
+    margin-top: 90%;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 18px;
+}
+
+input{
+    height: 50px;
+    width: 65%;
+}
+
+.imgPag1{
+    height: 100vh;
+    width: 77vh;
+}
+
+.text{
+
+    padding-top: 10%;
+    padding-left: 3%;
+}
+
+
+
+h3{
+    color: #bfbfbf;
+    font-family: "Montserrat", Arial, sans-serif;;
+    position: absolute;
+    margin-top: 2%;
+}
+
+h4{
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 70px;
+    color: #ededed;
+}
+
+h5{
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+.gold{
+    color: #ccb78f;
+}
